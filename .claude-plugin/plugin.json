@@ -1,0 +1,16 @@
+{
+  "name": "zazu",
+  "version": "0.1.0",
+  "description": "Deployment orchestration: simulate users, manage dev ops, and track project health across the D2D ecosystem",
+  "author": "pbpieper",
+  "skills": [
+    "skills/user-sim",
+    "skills/dev-ops",
+    "skills/ceo-dashboard"
+  ],
+  "agents": [
+    "agents/user-agent.md",
+    "agents/dev-agent.md",
+    "agents/ceo-agent.md"
+  ]
+}

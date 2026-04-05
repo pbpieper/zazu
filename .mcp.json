@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "creative-hub": {
+      "type": "http",
+      "url": "http://localhost:8420",
+      "description": "Local AI generation backend (image, speech, audio, video, LLM)"
+    }
+  }
+}
